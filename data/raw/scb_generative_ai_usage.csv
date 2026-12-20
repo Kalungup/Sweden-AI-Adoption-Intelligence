@@ -1,0 +1,93 @@
+"Used any generative AI tool (number of persons) by use of the internet, sex, study domain and year"
+
+"use of the internet","sex","study domain","2024","2025","2026"
+"used any generative AI tool","men","16-24 years",351400,385200,409900
+"used any generative AI tool","men","25-34 years",320700,462700,445000
+"used any generative AI tool","men","35-44 years",273500,376800,440800
+"used any generative AI tool","men","45-54 years",181900,305500,375200
+"used any generative AI tool","men","55-64 years",88900,151900,291700
+"used any generative AI tool","men","65-74 years",28800,53800,120200
+"used any generative AI tool","men","75-84 years",..,..,61200
+"used any generative AI tool","men","75-85 years",..,..,62400
+"used any generative AI tool","men","85+ years",..,..,..
+"used any generative AI tool","women","16-24 years",244400,348200,373800
+"used any generative AI tool","women","25-34 years",240500,347500,398600
+"used any generative AI tool","women","35-44 years",173700,312500,447800
+"used any generative AI tool","women","45-54 years",122400,254800,362600
+"used any generative AI tool","women","55-64 years",57300,137700,257500
+"used any generative AI tool","women","65-74 years",..,24400,90000
+"used any generative AI tool","women","75-84 years",..,..,46000
+"used any generative AI tool","women","75-85 years",..,..,47100
+"used any generative AI tool","women","85+ years",..,..,..
+"have not used generative AI tool","men","16-24 years",206500,172100,98100
+"have not used generative AI tool","men","25-34 years",400600,243800,183200
+"have not used generative AI tool","men","35-44 years",432300,327200,241100
+"have not used generative AI tool","men","45-54 years",465100,343600,252600
+"have not used generative AI tool","men","55-64 years",542300,469700,337600
+"have not used generative AI tool","men","65-74 years",453500,443000,374200
+"have not used generative AI tool","men","75-84 years",320500,320200,302500
+"have not used generative AI tool","men","75-85 years",337600,334800,318600
+"have not used generative AI tool","men","85+ years",71200,74100,78000
+"have not used generative AI tool","women","16-24 years",268300,168000,117200
+"have not used generative AI tool","women","25-34 years",432300,325600,203300
+"have not used generative AI tool","women","35-44 years",488300,372800,215000
+"have not used generative AI tool","women","45-54 years",511700,375200,269500
+"have not used generative AI tool","women","55-64 years",559400,485000,358700
+"have not used generative AI tool","women","65-74 years",489300,481600,415100
+"have not used generative AI tool","women","75-84 years",350100,369400,345000
+"have not used generative AI tool","women","75-85 years",371400,388600,361200
+"have not used generative AI tool","women","85+ years",93100,85500,110300
+"used AI as a search engine","men","16-24 years",..,..,330100
+"used AI as a search engine","men","25-34 years",..,..,331100
+"used AI as a search engine","men","35-44 years",..,..,329600
+"used AI as a search engine","men","45-54 years",..,..,287800
+"used AI as a search engine","men","55-64 years",..,..,223400
+"used AI as a search engine","men","65-74 years",..,..,95200
+"used AI as a search engine","men","75-84 years",..,..,49700
+"used AI as a search engine","men","75-85 years",..,..,50500
+"used AI as a search engine","men","85+ years",..,..,..
+"used AI as a search engine","women","16-24 years",..,..,272100
+"used AI as a search engine","women","25-34 years",..,..,310800
+"used AI as a search engine","women","35-44 years",..,..,306200
+"used AI as a search engine","women","45-54 years",..,..,257600
+"used AI as a search engine","women","55-64 years",..,..,180600
+"used AI as a search engine","women","65-74 years",..,..,63700
+"used AI as a search engine","women","75-84 years",..,..,..
+"used AI as a search engine","women","75-85 years",..,..,26500
+"used AI as a search engine","women","85+ years",..,..,..
+"used AI for text and language: summarize, translate, edit, create","men","16-24 years",..,..,273400
+"used AI for text and language: summarize, translate, edit, create","men","25-34 years",..,..,320400
+"used AI for text and language: summarize, translate, edit, create","men","35-44 years",..,..,344800
+"used AI for text and language: summarize, translate, edit, create","men","45-54 years",..,..,286900
+"used AI for text and language: summarize, translate, edit, create","men","55-64 years",..,..,203100
+"used AI for text and language: summarize, translate, edit, create","men","65-74 years",..,..,58600
+"used AI for text and language: summarize, translate, edit, create","men","75-84 years",..,..,..
+"used AI for text and language: summarize, translate, edit, create","men","75-85 years",..,..,..
+"used AI for text and language: summarize, translate, edit, create","men","85+ years",..,..,..
+"used AI for text and language: summarize, translate, edit, create","women","16-24 years",..,..,285400
+"used AI for text and language: summarize, translate, edit, create","women","25-34 years",..,..,290400
+"used AI for text and language: summarize, translate, edit, create","women","35-44 years",..,..,351900
+"used AI for text and language: summarize, translate, edit, create","women","45-54 years",..,..,273600
+"used AI for text and language: summarize, translate, edit, create","women","55-64 years",..,..,168600
+"used AI for text and language: summarize, translate, edit, create","women","65-74 years",..,..,40700
+"used AI for text and language: summarize, translate, edit, create","women","75-84 years",..,..,..
+"used AI for text and language: summarize, translate, edit, create","women","75-85 years",..,..,..
+"used AI for text and language: summarize, translate, edit, create","women","85+ years",..,..,..
+"used AI to create music, video, images, graphics, design","men","16-24 years",..,..,137600
+"used AI to create music, video, images, graphics, design","men","25-34 years",..,..,164200
+"used AI to create music, video, images, graphics, design","men","35-44 years",..,..,229100
+"used AI to create music, video, images, graphics, design","men","45-54 years",..,..,152800
+"used AI to create music, video, images, graphics, design","men","55-64 years",..,..,106500
+"used AI to create music, video, images, graphics, design","men","65-74 years",..,..,27300
+"used AI to create music, video, images, graphics, design","men","75-84 years",..,..,..
+"used AI to create music, video, images, graphics, design","men","75-85 years",..,..,..
+"used AI to create music, video, images, graphics, design","men","85+ years",..,..,..
+"used AI to create music, video, images, graphics, design","women","16-24 years",..,..,108700
+"used AI to create music, video, images, graphics, design","women","25-34 years",..,..,167400
+"used AI to create music, video, images, graphics, design","women","35-44 years",..,..,176000
+"used AI to create music, video, images, graphics, design","women","45-54 years",..,..,113100
+"used AI to create music, video, images, graphics, design","women","55-64 years",..,..,78700
+"used AI to create music, video, images, graphics, design","women","65-74 years",..,..,..
+"used AI to create music, video, images, graphics, design","women","75-84 years",..,..,..
+"used AI to create music, video, images, graphics, design","women","75-85 years",..,..,..
+"used AI to create music, video, images, graphics, design","women","85+ years",..,..,..
